@@ -248,6 +248,147 @@ export const BLOG_POSTS: BlogPost[] = [
       },
     ],
   },
+  {
+    slug: "global-entry-vs-tsa-precheck",
+    title: "Global Entry vs. TSA PreCheck: Which One Actually Solves Your Problem",
+    description:
+      "TSA PreCheck and Global Entry get lumped together constantly, but they solve two different lines at two different moments of your trip. Here's the actual difference, and why the harder one to get is usually the one worth getting.",
+    persona: "Deciding which program to apply for",
+    publishedAt: "2026-09-08",
+    body: [
+      {
+        type: "p",
+        text: "Here's the one-sentence version, since most explanations of this bury it: TSA PreCheck speeds up the domestic security line on the way out. Global Entry speeds up the Customs line on the way back in — and includes TSA PreCheck for free. If you only ever fly domestically, PreCheck alone is the right call. If you leave the country even occasionally, Global Entry is the one to actually apply for.",
+      },
+      {
+        type: "h2",
+        text: "Two different lines, at two different moments",
+      },
+      {
+        type: "p",
+        text: "TSA PreCheck exists entirely inside U.S. airports, on the way to your gate — shoes stay on, laptop stays in the bag, and you move through a shorter line at security. It does nothing for you at immigration or Customs, and it doesn't exist outside the U.S. at all. Global Entry solves a completely different bottleneck: the line CBP officers process after an international flight lands back in the U.S., which regular travelers can spend 30 to 60-plus minutes standing in during a busy arrival bank. Global Entry members skip that line for a kiosk or app-based check that usually takes under a minute.",
+      },
+      {
+        type: "h2",
+        text: "Why this isn't really a choice between two programs",
+      },
+      {
+        type: "p",
+        text: "Global Entry membership includes TSA PreCheck automatically, on the same Known Traveler Number, at no extra cost. There's no world where getting Global Entry means giving up PreCheck — it's strictly additive. That reframes the actual decision: it's not \"Global Entry or PreCheck,\" it's \"do I only need the smaller program, or do I need both.\"",
+      },
+      {
+        type: "ul",
+        items: [
+          "TSA PreCheck: $78 for 5 years, domestic security only, roughly a 10-minute enrollment appointment, approval often within days.",
+          "Global Entry: $120 for 5 years, includes PreCheck, plus skips the Customs line on international arrivals. The application is the same effort — the interview is the part that actually takes time to schedule.",
+        ],
+      },
+      {
+        type: "h2",
+        text: "The part that actually decides which one to apply for",
+      },
+      {
+        type: "p",
+        text: "Cost isn't really the deciding factor — $42 over five years is noise, and a lot of travel credit cards reimburse the Global Entry fee outright, which makes PreCheck-only the worse deal on pure math. The real question is whether you're ever leaving the country. If the answer is \"maybe, eventually,\" Global Entry is still usually the better bet, because you'd otherwise be paying for PreCheck now and re-applying — background check, fee, and interview all over again — the first time an international trip shows up.",
+      },
+      {
+        type: "h2",
+        text: "Where Global Entry actually costs you more: the interview",
+      },
+      {
+        type: "p",
+        text: "This is the part that isn't obvious from a features comparison. PreCheck's enrollment appointment is short and availability is generally decent. Global Entry's in-person interview — the step CBP requires after it conditionally approves your application — runs into real scheduling backlogs at busy enrollment centers, sometimes for months. That's not a knock on Global Entry's value, but it's the actual cost most people underestimate: not the extra $42, but the extra waiting once you're through the paperwork.",
+      },
+      {
+        type: "h2",
+        text: "If you're not sure yet",
+      },
+      {
+        type: "p",
+        text: "Apply for Global Entry rather than PreCheck alone unless you're genuinely certain you'll never need the international side — the downside of over-applying is a slightly longer interview wait; the downside of under-applying is doing the whole process twice.",
+      },
+      {
+        type: "cta",
+        kicker: "Already applied and stuck on the interview step?",
+        text: "Answer two questions about your approval stage and timeline, and we'll tell you which appointment-alert service actually fits — or whether you don't need one yet.",
+        label: "Take the 2-question quiz",
+        href: "/#which",
+      },
+    ],
+  },
+  {
+    slug: "how-to-get-global-entry-appointment",
+    title: "How to Actually Get a Global Entry Appointment When Everything Shows Booked",
+    description:
+      "Conditional approval is the easy part. Here's what the scheduler doesn't tell you about finding an open interview slot, and the moves that actually work when your nearest enrollment center shows nothing for months.",
+    persona: "Stuck on scheduling",
+    publishedAt: "2026-09-08",
+    body: [
+      {
+        type: "p",
+        text: "If you're conditionally approved and staring at a scheduler that shows nothing open for months, you haven't done anything wrong. This is a capacity problem, not an approval problem — enrollment centers near major cities simply don't have enough interview slots for the demand. The fix isn't waiting it out on one location; it's changing how you search.",
+      },
+      {
+        type: "h2",
+        text: "You can't book until you're conditionally approved",
+      },
+      {
+        type: "p",
+        text: "The \"Schedule Interview\" option on your Trusted Traveler Programs (TTP) dashboard only appears after CBP has conditionally approved your application — a background check that typically takes a few weeks but can run longer. If you don't see a scheduling option yet, that's the reason, not a broken scheduler.",
+      },
+      {
+        type: "h2",
+        text: "You're not limited to your closest enrollment center",
+      },
+      {
+        type: "p",
+        text: "This is the single most useful thing to know about the scheduler: you can search and book any enrollment center in the country, not just the one nearest you. Small regional airports and land border crossings routinely have far more open slots than a major hub airport in a big metro area, because the same national interview capacity is spread far more thinly there. Applicants who widen their search radius consistently get interviewed faster than applicants who wait on one city.",
+      },
+      {
+        type: "ul",
+        items: [
+          "Check enrollment centers a few hours' drive away, not just your home airport — a smaller location can mean weeks or months of difference.",
+          "Land border crossings often run Global Entry enrollment too, and tend to be far less congested than airport locations.",
+          "If you have any international travel already planned, check whether your departure or arrival airport supports Enrollment on Arrival — it folds the interview into your normal re-entry inspection and skips the domestic scheduler entirely.",
+        ],
+      },
+      {
+        type: "h2",
+        text: "Cancellations create openings constantly — but only if you're watching",
+      },
+      {
+        type: "p",
+        text: "The scheduler doesn't notify you when a new slot opens. Other applicants reschedule and cancel constantly, and those slots reappear at unpredictable times — including at locations that showed nothing a day earlier. Checking once and concluding a location is hopeless is the most common mistake; checking every few days across a handful of locations is what actually catches an opening.",
+      },
+      {
+        type: "h2",
+        text: "What manual checking actually costs you",
+      },
+      {
+        type: "p",
+        text: "The honest tradeoff: watching multiple enrollment centers by hand, every few days, for weeks or months, works — it's just tedious, and cancelled slots at popular locations tend to get claimed within minutes of appearing. That's the entire case for a paid appointment-alert service: not that it can book anything for you (it can't — you still have to confirm the slot yourself), but that it watches more locations, more constantly, than most people are willing to do manually.",
+      },
+      {
+        type: "h2",
+        text: "What to have ready once you do get booked",
+      },
+      {
+        type: "ul",
+        items: [
+          "A valid passport, and your Permanent Resident Card if that applies to your status.",
+          "Proof of current residency if requested — a driver's license, mortgage or lease statement, or utility bill with your current address.",
+          "Any documents specifically called out in your appointment confirmation email — re-read it before you go rather than assuming a generic packing list covers you.",
+        ],
+      },
+      {
+        type: "cta",
+        kicker: "Tired of refreshing the scheduler yourself?",
+        text: "Answer two questions about your approval stage and timeline, and we'll tell you which appointment-alert service actually fits — or whether you don't need one yet.",
+        label: "Take the 2-question quiz",
+        href: "/#which",
+      },
+    ],
+  },
 ];
 
 export function getPublishedPosts(): BlogPost[] {
