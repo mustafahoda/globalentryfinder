@@ -7,7 +7,7 @@ export default function Footer() {
         globalentryfinder.com is an independent comparison resource operated by the same team
         that built{" "}
         <a
-          href="https://snapslot.co"
+          href="https://snapslot.co/?utm_source=globalentryfinder&utm_medium=referral&utm_campaign=footer"
           target="_blank"
           rel="noopener noreferrer"
           className="text-accent hover:underline"

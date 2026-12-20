@@ -4,6 +4,7 @@ import { notFound } from "next/navigation";
 import Footer from "@/components/Footer";
 import BlogPostBody from "@/components/BlogPostBody";
 import { BLOG_POSTS, getPostBySlug, getPublishedPosts } from "@/lib/blogData";
+import SnapslotSignupLink from "@/components/SnapslotSignupLink";
 
 const SITE_URL = "https://globalentryfinder.com";
 
@@ -75,6 +76,7 @@ export default function BlogPostPage({ params }: { params: { slug: string } }) {
         <Link href="/blog" className="text-sm hover:text-accent">
           Blog
         </Link>
+        <SnapslotSignupLink content="blog_post" />
       </nav>
 
       <main className="max-w-[720px] mx-auto px-5 sm:px-8 md:px-16 pt-8 sm:pt-12 pb-24">

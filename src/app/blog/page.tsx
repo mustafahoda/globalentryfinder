@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import Footer from "@/components/Footer";
 import { getPublishedPosts } from "@/lib/blogData";
+import SnapslotSignupLink from "@/components/SnapslotSignupLink";
 
 export const metadata: Metadata = {
   title: "Blog",
@@ -37,6 +38,7 @@ export default function BlogIndexPage() {
         <Link href="/blog" className="text-sm hover:text-accent">
           Blog
         </Link>
+        <SnapslotSignupLink content="blog_index" />
       </nav>
 
       <main className="max-w-[720px] mx-auto px-5 sm:px-8 md:px-16 pt-8 sm:pt-12 pb-24">

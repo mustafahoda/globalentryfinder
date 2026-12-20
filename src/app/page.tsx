@@ -8,6 +8,7 @@ import { LiveTrackerProvider } from "@/components/LiveTrackerProvider";
 import FaqSection from "@/components/FaqSection";
 import Footer from "@/components/Footer";
 import { FAQ_ITEMS } from "@/lib/faqData";
+import SnapslotSignupLink from "@/components/SnapslotSignupLink";
 
 const HEADLINE = "Which appointment finder is right for you?";
 const SITE_URL = "https://globalentryfinder.com";
@@ -72,6 +73,7 @@ export default function HomePage() {
         <span className="hidden sm:inline-flex items-center text-accent px-2 py-1 text-sm">
           Updated August 2026
         </span>
+        <SnapslotSignupLink content="home" />
       </nav>
 
       <main className="max-w-[1200px] mx-auto px-5 sm:px-8 md:px-16 pt-8 sm:pt-12 pb-24">
